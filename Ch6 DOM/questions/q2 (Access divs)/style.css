@@ -1,0 +1,12 @@
+/* Create 3 divs with common class name - "box". Access them & add some unique text to each of them. */
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+    margin: 5px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

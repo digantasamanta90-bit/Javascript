@@ -1,4 +1,4 @@
-h1{
+/* h1{
     color: blue
 }
 body{
@@ -10,4 +10,15 @@ button{
 }
 button:active{
     background-color: brown;
+} */
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+    margin: 5px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
