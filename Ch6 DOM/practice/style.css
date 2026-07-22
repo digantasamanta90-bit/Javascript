@@ -1,0 +1,13 @@
+h1{
+    color: blue
+}
+body{
+    background-color: aqua;
+}
+button{
+    color: white;
+    background-color: blueviolet;
+}
+button:active{
+    background-color: brown;
+}
