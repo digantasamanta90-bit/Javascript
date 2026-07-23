@@ -13,9 +13,16 @@
 // divs[1].innerText = "new value 2";
 // divs[2].innerText = "new value 3";
 
-let divs = document.querySelectorAll(".box");
-let idx =1;
-for (div of divs){
-    div.innerText = `new value ${idx}`;
-    idx++;
-}
+// let divs = document.querySelectorAll(".box");
+// let idx =1;
+// for (div of divs){
+//     div.innerText = `new value ${idx}`;
+//     idx++;
+// }
+
+
+let newBtn = document.createElement("button");
+newBtn.innerText = "click me!";
+newBtn.style.color = "white";
+newBtn.style.backgroundColor = "red";
+document.querySelector("body").prepend(newBtn);
